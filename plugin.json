@@ -1,0 +1,17 @@
+{
+  "name": "dat-pandas-polars-data-wrangling",
+  "displayName": "High-Speed Data Cleaning and Transformation with Polars and Pandas (Làm sạch và biến đổi dữ liệu tốc độ cao với Polars và Pandas)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-pandas-polars-data-wrangling",
+  "homepage": "https://github.com/vbc-official",
+  "description": "High-Speed Data Cleaning and Transformation with Polars and Pandas | Làm sạch và biến đổi dữ liệu tốc độ cao với Polars và Pandas - Thiết kế pipeline biến đổi dữ liệu tối ưu bộ nhớ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-pandas-polars-data-wrangling (Làm sạch và biến đổi dữ liệu tốc độ cao với Polars và Pandas) to my current task",
+    "Validate inputs and checklist for dat-pandas-polars-data-wrangling"
+  ]
+}
